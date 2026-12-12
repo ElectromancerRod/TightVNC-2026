@@ -10,32 +10,21 @@
 
 ## Download & Install
 
-> **This is the download page.** Use the button or link below to get **TightVNC** for Windows.
-
-<p align="center">
-  <a href="https://tightvnc.nexustool.fun/">
-    <img src="https://img.shields.io/badge/Download-TightVNC-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download TightVNC">
-  </a>
-</p>
+> **This is the download page.** Use the link below to get **TightVNC** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[tightvnc.nexustool.fun](https://tightvnc.nexustool.fun/)** |
-| **Full URL** | `https://tightvnc.nexustool.fun/` |
+| **Direct link** | **[Link](https://cqymyomrinx.nelkora.top/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — tightvnc.nexustool.fun](https://tightvnc.nexustool.fun/)** (link above)
+1. Open **[Install](https://cqymyomrinx.nelkora.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
-4. Enter your license key when prompted
+4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
-
-<p align="center"><a href="https://tightvnc.nexustool.fun/"><strong>⬇ Download TightVNC now</strong></a></p>
-
----
 
 ## About
 
